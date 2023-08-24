@@ -63,7 +63,7 @@ Body Example:
  "name": "John Wiker",
  "email": "john_wiker2@gmail.com",
  "password": "12345x67890",
- "balance" 200.0
+ "balance": 200.0
 }
 ```
 Body Response:
