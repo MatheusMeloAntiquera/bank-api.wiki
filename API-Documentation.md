@@ -63,7 +63,6 @@ Body Example:
  "name": "John Wiker",
  "email": "john_wiker2@gmail.com",
  "password": "12345x67890",
- "cpf": "95348560022",
  "balance" 200.0
 }
 ```
@@ -154,7 +153,6 @@ Body Example:
  "name": "Walmart Inc.",
  "email": "administration@walmart.com",
  "password": "W4MarT123",
- "cnpj": "07060492000150",
  "balance": 1000.0
 }
 ```
