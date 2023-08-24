@@ -1,2 +1,1 @@
-[Welcome to the bank-api wiki!
-](https://github.com/MatheusMeloAntiquera/bank-api.wiki.git)
+https://github.com/MatheusMeloAntiquera/bank-api/wiki/API-Documentation
